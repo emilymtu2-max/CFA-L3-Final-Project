@@ -20,46 +20,57 @@ body {
     padding: 3rem 5rem 1rem; 
 }
 
+.search {
+    position: relative; 
+}
+
 .search input {
     width: 100%;
     box-sizing: border-box;
-    padding: 1rem 1.5rem;
-    border: 1px solid #dddddd;
     border-radius: 999px;
     background: white;
-    font-family: "Montagu Slab"; 
+    font-family: "Montagu Slab";
+    padding: 1.25rem 3.5rem 1.25rem 1.5rem; 
+    border: 1px solid #dddddd;
+    font-size: 1rem;
 }
 
 .cards {
-    padding: 1rem 3rem;
-    display: flex; 
-    gap: 2rem; 
+    padding: 1rem 5rem 3rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
 }
 
 .card {
-    background:#A8C5A0;
-    border-radius: 8px;
-    padding: 1rem; 
-    width: 400px;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
 }
 
-.header,
-.subhead {
-    color: #4A7C59;
-    margin: 0; 
+.card .header {
+    color: #E8B4A0;
+    margin: 0;
+    padding: 1.5rem;
+    font-size: 1.25rem;
 }
 
 .card-img {
-    height: 160px; 
+    display: block;
     width: 100%;
-    margin: 1rem -1rem; 
+    object-fit: cover;
+    height: 200px;
     background: #e4e4e4;
 }
 
+.card p {
+    padding: 0 1.5rem;
+}
+
 .actions {
-    display: flex; 
-    justify-content: flex-end; 
-    gap: 0.5rem;
+    display: flex;
+    justify-content: flex-end;
+    padding: 1rem 1.5rem 2rem;
 }
 
 .btnLink {
@@ -69,6 +80,8 @@ body {
     border-radius: 999px; 
     padding: 0.5rem 1rem; 
     font-family: "Montagu Slab"; 
+    display: inline-block;
+    text-decoration: none;
 }
 
 header {

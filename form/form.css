@@ -1,27 +1,27 @@
-html {
-    height: 100%;
+body {
+    margin: 0; 
+    font-family: "Montagu Slab"; 
+    background: #F4F1EA; 
 }
 
-body {
-    min-height: 100%;
+header h1 {
     margin: 0;
-    background-color: #F4F1EA;
-    background-repeat: no-repeat;
-    background-image: url();
-    background-attachment: fixed;
-    background-size: cover;
-    background-position: center bottom;
-    font-family: "Poppins", sans-serif;
+    font-size: 2rem;
+    font-weight: normal;
     color: #4A7C59;
-    text-align: center;
-    line-height: 1.7;
+}
+div a {
+    color: #E8B4A0;
+    text-decoration: none;
+    margin-left: 2rem;
 }
 
 h1 {
-    padding-top: 30px;
-    font-size: 3rem;
-    color: #4A7C59;
-    font-weight: 300;
+    color: #E8B4A0;
+    font-weight: 700;
+    font-size:3rem;
+    margin:0;
+    font-family:Montagu Slab;
 }
 
 main {
@@ -49,6 +49,7 @@ label, input {
     margin: auto;
     display: inline-block;
     box-sizing: border-box;
+    border-radius: 999px;
     flex-direction: column;
     width: 100%;
 }
@@ -56,6 +57,7 @@ label, input {
 input {
     margin-bottom: 1rem;
     padding: 0.75rem;
+
 }
 
 label {
@@ -65,6 +67,7 @@ label {
 
 textarea {
     width: 100%;
+    border-radius: 1rem;
 }
 
 .button {

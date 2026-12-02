@@ -1,0 +1,75 @@
+html {
+    height: 100%;
+}
+
+body {
+    min-height: 100%;
+    margin: 0;
+    background-color: #F4F1EA;
+    background-repeat: no-repeat;
+    background-image: url('cupcake-bg.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center bottom;
+    font-family: "Poppins", sans-serif;
+    color: #A8C5A0;
+    text-align: center;
+    line-height: 1.7;
+}
+
+h1 {
+    padding-top: 30px;
+    font-size: 3rem;
+    color: #A8C5A0;
+    font-weight: 300;
+}
+
+main {
+    margin: auto;
+    padding-bottom: 80px;
+}
+
+#wellness-form {
+    max-width: 650px;
+    background-color: #A8C5A0;
+    margin: 50px auto 0 auto;
+    padding: 50px;
+    text-align: left;
+    box-shadow: 0 0 15px #4A7C59;
+}
+
+/*======= Practice Session student code below ==========*/
+
+label, input {
+    margin: auto;
+    display: inline-block;
+    box-sizing: border-box;
+    flex-direction: column;
+    width: 100%;
+}
+
+input {
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+}
+
+label {
+    padding: auto;
+    font-size: 25px;
+}
+
+textarea {
+    width: 100%;
+}
+
+.button {
+    background-color: #E8B4A0;
+    color: white;
+    font-size: 20px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #E8B4A0;
+}

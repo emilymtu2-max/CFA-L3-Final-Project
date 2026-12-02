@@ -2,8 +2,15 @@ body {
     margin: 0; 
     font-family: "Montagu Slab"; 
     background: #F4F1EA; 
+    color: #4A7C59;
 }
-
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 5rem;
+    background: #F4F1EA;
+}
 header h1 {
     margin: 0;
     font-size: 2rem;
@@ -17,9 +24,10 @@ div a {
 }
 
 h1 {
+    text-align: center;
     color: #E8B4A0;
     font-weight: 700;
-    font-size:3rem;
+    font-size:4rem;
     margin:0;
     font-family:Montagu Slab;
 }
@@ -38,6 +46,7 @@ main {
 
 #wellness-form {
     max-width: 650px;
+    margin-top: 50px;
     background-color: #A8C5A0;
     margin: 50px auto 0 auto;
     padding: 50px;
@@ -45,7 +54,18 @@ main {
     box-shadow: 0 0 15px #4A7C59;
 }
 
-label, input {
+label,
+input,
+textarea {
+    margin-top: 50px;
+    margin: 0 auto;
+    display: block;
+    width: 100%;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+label {
     margin: auto;
     display: inline-block;
     box-sizing: border-box;
@@ -55,9 +75,14 @@ label, input {
 }
 
 input {
-    margin-bottom: 1rem;
-    padding: 0.75rem;
-
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 999px;
+    background: white;
+    font-family: "Montagu Slab";
+    padding: 1.25rem 3.5rem 1.25rem 1.5rem; 
+    border: 1px solid #dddddd;
+    font-size: 1rem;
 }
 
 label {
@@ -72,13 +97,16 @@ textarea {
 
 .button {
     background-color: #E8B4A0;
-    color: #4A7C59;
+    color: #F4F1EA;
     font-size: 20px;
     border-radius: 30px;
     cursor: pointer;
+    margin-top: 50px;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
 }
 
 .button:hover {
     background-color: #4A7C59;
-    color: #E8B4A0;
 }

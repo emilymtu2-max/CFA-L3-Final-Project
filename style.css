@@ -85,6 +85,7 @@ header a {
 
 #mainButton1{
     padding: 10px 20px;
+    margin:10px;
     color: #E8B4A0;
     background:#F4F1EA;
     border-color:#E8B4A0;
@@ -95,6 +96,7 @@ header a {
 
 #mainButton2{
     padding: 10px 20px;
+    margin:10px;
     color:#F4F1EA;
     background:#E8B4A0;
     border:1px;

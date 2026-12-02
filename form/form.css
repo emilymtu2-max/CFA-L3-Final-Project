@@ -7,12 +7,12 @@ body {
     margin: 0;
     background-color: #F4F1EA;
     background-repeat: no-repeat;
-    background-image: url('cupcake-bg.jpg');
+    background-image: url();
     background-attachment: fixed;
     background-size: cover;
     background-position: center bottom;
     font-family: "Poppins", sans-serif;
-    color: #A8C5A0;
+    color: #4A7C59;
     text-align: center;
     line-height: 1.7;
 }
@@ -20,13 +20,20 @@ body {
 h1 {
     padding-top: 30px;
     font-size: 3rem;
-    color: #A8C5A0;
+    color: #4A7C59;
     font-weight: 300;
 }
 
 main {
     margin: auto;
     padding-bottom: 80px;
+}
+
+#a {
+    margin: auto;
+    display: inline;
+    box-sizing: border-box;
+
 }
 
 #wellness-form {
@@ -37,8 +44,6 @@ main {
     text-align: left;
     box-shadow: 0 0 15px #4A7C59;
 }
-
-/*======= Practice Session student code below ==========*/
 
 label, input {
     margin: auto;
@@ -64,12 +69,13 @@ textarea {
 
 .button {
     background-color: #E8B4A0;
-    color: white;
+    color: #4A7C59;
     font-size: 20px;
     border-radius: 30px;
     cursor: pointer;
 }
 
 .button:hover {
-    background-color: #E8B4A0;
+    background-color: #4A7C59;
+    color: #E8B4A0;
 }

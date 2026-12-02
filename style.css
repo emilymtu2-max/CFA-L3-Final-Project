@@ -32,10 +32,26 @@ body {
 
 
 
-#header{
-    background:#F4F1EA;
-    color:#A8C5A0;
-    margin: 10px;
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 5rem;
+    background: #F4F1EA;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 4rem;
+    font-weight: normal;
+    color: #4A7C59;
+}
+
+header a {
+    color: #E8B4A0;
+    text-decoration: none;
+    margin-left: 2rem;
+    font-size: 2rem
 }
 
 #catchPhrase{
@@ -96,4 +112,34 @@ body {
 
 }
 
+footer {
+    background: #A8C5A0;
+    border-top: 12px solid #A8C5A0;
+    padding: 5rem 5rem;
+}
 
+footer div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer h2 {
+    margin: 0;
+    font-size: 4rem;
+    font-weight: normal;
+    color: #4A7C59;
+    margin-right: auto;
+}
+
+footer a {
+    background: none;
+    border: none;
+    padding: 0;
+    margin-left: 6rem;
+    font-family: "Montagu Slab";
+    font-size: 2rem;
+    font-weight: 700;
+    color: #4A7C59;
+    cursor: pointer;
+}

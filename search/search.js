@@ -2,13 +2,13 @@ const resources = [
     {
         title: "Ways to deal with peer pressure",
         description: "Practical tips for handling pressure from friends.",
-        image: "../images/peer-pressure.jpg",
+        image: "https://images.unsplash.com/photo-1541199249251-f713e6145474?q=80&w=2274&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
         url: "https://www.wikihow.com/Deal-With-Peer-Pressure"
     },
     {
         title: "Mental Status Exam",
         description:"Self-exam",
-        image:"https://unsplash.com/photos/person-writing-on-white-paper-zNFT3o8HWks",
+        image:"https://images.unsplash.com/photo-1585432959449-b1c9c8cc49ac?q=80&w=2340&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
         url: "https://my.clevelandclinic.org/health/diagnostics/mental-status-exam"
     },
     {

@@ -4,16 +4,22 @@ body {
     background: #F4F1EA; 
 }
 
-.hero{
-    display: flex; 
-    align-items: center; 
-    justify-content: space-between; 
-    padding: 4rem 5rem; 
-    background: white; 
+.hero {
+    background-image: url("../images/friends.avif");
+    background-size: cover;
+    background-position: center;
+    min-height: 60vh; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .hero h1{
-    font-size: 3rem; 
+    color: #E8B4A0;
+    font-weight: 700;
+    font-size:150px;
+    margin:0;
+    font-family:Montagu Slab;
 }
 
 .resources {

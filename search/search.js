@@ -5,6 +5,42 @@ const resources = [
         image: "../images/peer-pressure.jpg",
         url: "https://www.wikihow.com/Deal-With-Peer-Pressure"
     },
+    {
+        title: "Mental Status Exam",
+        description:"Self-exam",
+        image:"https://unsplash.com/photos/person-writing-on-white-paper-zNFT3o8HWks",
+        url: "https://my.clevelandclinic.org/health/diagnostics/mental-status-exam"
+    },
+    {
+        title: "Stress",
+        description:"managing stress",
+        image:"",
+        url: "https://www.cdc.gov/mental-health/living-with/index.html"
+    },
+    {
+        title: "How to Ease Anxiety",
+        description:"",
+        image:"",
+        url: "https://www.webmd.com/mental-health/features/ways-to-reduce-anxiety"
+    },
+    {
+        title: "Coping with Depression",
+        description:"",
+        image:"",
+        url: "https://www.helpguide.org/mental-health/depression/coping-with-depression"
+    },
+    {
+        title: "PTSD",
+        description:"",
+        image:"",
+        url: "https://www.ptsd.va.gov/gethelp/selfhelp_coping.asp"
+    },
+    {
+        title: "Self-check on ADHD",
+        description:"",
+        image:"",
+        link: "https://www.reframeadhd.com/hidden-symptoms-quiz?tc=ps_po3l7c0ybl&cc=1040&&msclkid=1ab816e36261150485cf7de528d9e829&gclid=1ab816e36261150485cf7de528d9e829&gclsrc=3p.ds&gad_source=7&gad_campaignid=24195945763"
+    }
 ];
 
 const container = document.getElementById("cards");

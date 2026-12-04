@@ -1,4 +1,3 @@
-
 const button = document.querySelector("#learnMore");
 
 button.addEventListener("click", () => {

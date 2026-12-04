@@ -119,36 +119,39 @@ header a {
 
 #careForYou1{
     padding: 10px 20px;
-    width:130px;
+    width:180px;
     color: #F4F1EA;
     background:#E8B4A0;
     border-radius:10px;
     border: 1px solid #E8B4A0;
     position:absolute;
     right:250px;
+    font-size:15px;
 
 }
 
 #careForYou2{
     padding: 10px 20px;
-    width:100px;
+    width:150px;
     height:50px;
     color: #E8B4A0;
     background:#F4F1EA;
     border-radius:10px;
     border: 1px solid #E8B4A0;
     position:absolute;
-    right:130px;
+    right:90px;
+    font-size:15px;
 }
 
 
 #learnMore{
     padding: 10px 20px;
-    width:100px;
+    width:140px;
     color: #E8B4A0;
     background:#F4F1EA;
     border-radius:10px;
     border: 1px solid #E8B4A0;
+    font-size:20px;
 }
 
 #mainPage3{

@@ -92,6 +92,7 @@ header a {
     border-color:#E8B4A0;
     border-radius:10px;
     border:1px;
+    font-size:20px;
 
 }
 
@@ -102,7 +103,8 @@ header a {
     background:#E8B4A0;
     border:1px;
     border-radius:10px;
-    width: 140px;
+    width: 170px;
+    font-size:20px;
 }
 
 #mainPage2{

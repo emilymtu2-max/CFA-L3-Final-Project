@@ -1,6 +1,6 @@
 body {
     margin: 0; 
-    font-family: "Montagu Slab"; 
+    font-family: Aptos, Calibri, "Segoe UI", Helvetica, Arial, sans-serif; 
     background: #F4F1EA; 
     color: #4A7C59;
 }
@@ -24,8 +24,8 @@ header a {
     font-size: 2rem
 }
 footer {
-    background: #A8C5A0;
-    border-top: 12px solid #A8C5A0;
+    background: #E8B4A0;
+    border-top: 12px solid #E8B4A0;
     padding: 5rem 5rem;
 }
 
@@ -48,7 +48,7 @@ footer a {
     border: none;
     padding: 0;
     margin-left: 6rem;
-    font-family: "Montagu Slab";
+    font-family: Aptos, Calibri, "Segoe UI", Helvetica, Arial, sans-serif;
     font-size: 2rem;
     font-weight: 700;
     color: #4A7C59;
@@ -61,7 +61,7 @@ h1 {
     font-weight: 700;
     font-size:5rem;
     margin:0;
-    font-family:Montagu Slab;
+    font-family: Aptos, Calibri, "Segoe UI", Helvetica, Arial, sans-serif;
 }
 
 main {
@@ -112,7 +112,7 @@ input {
     box-sizing: border-box;
     border-radius: 999px;
     background: white;
-    font-family: "Montagu Slab";
+    font-family: Aptos, Calibri, "Segoe UI", Helvetica, Arial, sans-serif;
     padding: 1.25rem 3.5rem 1.25rem 1.5rem; 
     border: 1px solid #dddddd;
     font-size: 1rem;
@@ -142,4 +142,10 @@ textarea {
 
 .button:hover {
     background-color: #4A7C59;
+}
+
+button,
+input,
+textarea {
+    font-family: Aptos, Calibri, "Segoe UI", Helvetica, Arial, sans-serif;
 }

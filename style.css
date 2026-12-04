@@ -87,7 +87,7 @@ header a {
 #mainButton1{
     padding: 10px 20px;
     margin:10px;
-    color: #E8B4A0;
+    color:black;
     background:#F4F1EA;
     border-color:#E8B4A0;
     border-radius:10px;
@@ -98,11 +98,11 @@ header a {
 #mainButton2{
     padding: 10px 20px;
     margin:10px;
-    color:#F4F1EA;
+    color:black;
     background:#E8B4A0;
     border:1px;
     border-radius:10px;
-
+    width: 140px;
 }
 
 #mainPage2{
@@ -117,6 +117,31 @@ header a {
     padding:0px;
 }
 
+#careForYou1{
+    padding: 10px 20px;
+    width:130px;
+    color: #F4F1EA;
+    background:#E8B4A0;
+    border-radius:10px;
+    border: 1px solid #E8B4A0;
+    position:absolute;
+    right:250px;
+
+}
+
+#careForYou2{
+    padding: 10px 20px;
+    width:100px;
+    height:50px;
+    color: #E8B4A0;
+    background:#F4F1EA;
+    border-radius:10px;
+    border: 1px solid #E8B4A0;
+    position:absolute;
+    right:130px;
+}
+
+
 #learnMore{
     padding: 10px 20px;
     width:100px;
@@ -128,6 +153,7 @@ header a {
 
 #mainPage3{
     background:#A8C5A0;
+    height: 250px;
 
 }
 

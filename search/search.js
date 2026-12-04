@@ -18,7 +18,7 @@ const resources = [
         url: "https://www.cdc.gov/mental-health/living-with/index.html"
     },
     {
-        title: "WebMD: How to Stop Feeling Anxious Right Now",
+        title: "WebMD: How to Stop Feeling Anxious",
         description: "Quick tricks to calm anxiety in the moment and signs it's time to get help.",
         image: "https://images.pexels.com/photos/31464245/pexels-photo-31464245.jpeg",
         url: "https://www.webmd.com/mental-health/features/ways-to-reduce-anxiety"

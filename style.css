@@ -4,7 +4,7 @@ html {
 
 body {
     margin: 0; 
-    font-family: "Montagu Slab"; 
+    font-family: Aptos, Calibri, "Segoe UI", Helvetica, Arial, sans-serif; 
     background: #F4F1EA; 
 }
 
@@ -25,17 +25,6 @@ body {
     gap: 20px; 
     padding: 20px;
 }
-
-/*
-#catchPhrase{
-  background: url("images/happyKids.png") center center no-repeat;
-  background-size: 100%;
-  width:80%;
-  height:480px;
-  align-items: center;
-  margin:0px;
-}
-*/
 
 
 
@@ -87,7 +76,7 @@ header a {
     font-weight: 700;
     font-size: 150px;
     margin: 0;
-    font-family: "Montagu Slab";
+    font-family: Aptos, Calibri, "Segoe UI", Helvetica, Arial, sans-serif;
 }
 
 #searchTester{
@@ -143,8 +132,8 @@ header a {
 }
 
 footer {
-    background: #A8C5A0;
-    border-top: 12px solid #A8C5A0;
+    background: #E8B4A0;
+    border-top: 12px solid #E8B4A0;
     padding: 5rem 5rem;
 }
 
@@ -167,9 +156,15 @@ footer a {
     border: none;
     padding: 0;
     margin-left: 6rem;
-    font-family: "Montagu Slab";
+    font-family: Aptos, Calibri, "Segoe UI", Helvetica, Arial, sans-serif;
     font-size: 2rem;
     font-weight: 700;
     color: #4A7C59;
     cursor: pointer;
+}
+
+button,
+input,
+textarea {
+    font-family: Aptos, Calibri, "Segoe UI", Helvetica, Arial, sans-serif;
 }

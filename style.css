@@ -153,8 +153,11 @@ header a {
 
 #mainPage3{
     background:#A8C5A0;
-    height: 250px;
-
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:80px;
 }
 
 footer {

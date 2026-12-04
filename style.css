@@ -15,15 +15,16 @@ body {
 }
 
 #boxTitle{
-    padding: 20px;
+    padding: 70px;
     color:#4A7C59;
+    font-size:60px;
 }
 
 #box{
     display:grid;
     grid-template-columns: 1fr 1fr; 
     gap: 20px; 
-    padding: 20px;
+    padding: 70px;
 }
 
 /*
@@ -117,24 +118,23 @@ header a {
 
 #mainPage2{
     background:#F4F1EA;
-    color:#A8C5A0;
+    color: #4A7C59;
 
 }
 
 #main1{
     font-size:20px;
-    color:#E8B4A0;
+    color:black;
     padding:0px;
 }
 
 #learnMore{
-      padding: 10px 20px;
+    padding: 10px 20px;
+    width:100px;
     color: #E8B4A0;
     background:#F4F1EA;
-    border-color:#E8B4A0;
     border-radius:10px;
-    border:1px;
-
+    border: 1px solid #E8B4A0;
 }
 
 #mainPage3{
